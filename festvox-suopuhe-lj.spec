@@ -45,8 +45,8 @@ festvox-suopuhe-lj.
 
 %prep
 %setup -q -n festival
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 cp -a %{SOURCE1} .
 cat > README.install.urpmi <<EOF
 See suopuhe usage instructions in
